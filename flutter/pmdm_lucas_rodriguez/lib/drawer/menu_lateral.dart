@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:pmdm_lucas_rodriguez/screens/ejercicio_1.dart';
+import 'package:pmdm_lucas_rodriguez/screens/ejercicio_10.dart';
+import 'package:pmdm_lucas_rodriguez/screens/ejercicio_11.dart';
 import 'package:pmdm_lucas_rodriguez/screens/ejercicio_3.dart';
 import 'package:pmdm_lucas_rodriguez/screens/ejercicio_4.dart';
 import 'package:pmdm_lucas_rodriguez/screens/ejercicio_5.dart';
@@ -188,6 +190,40 @@ class MenuLateral extends StatelessWidget {
                 Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (BuildContext context) => const Ejercicio9(),
+                  ),
+                );
+              },
+            ),
+          ),
+          Ink(
+            color: const Color.fromARGB(126, 251, 250, 250),
+            child: ListTile(
+              title: Text(
+                "Ejercicio nº10",
+                style: GoogleFonts.alumniSans(fontSize: 25),
+              ),
+              onTap: () {
+                Navigator.of(context).pop();
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (BuildContext context) => const Ejercicio10(),
+                  ),
+                );
+              },
+            ),
+          ),
+          Ink(
+            color: const Color.fromARGB(126, 251, 250, 250),
+            child: ListTile(
+              title: Text(
+                "Ejercicio nº11",
+                style: GoogleFonts.alumniSans(fontSize: 25),
+              ),
+              onTap: () {
+                Navigator.of(context).pop();
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (BuildContext context) => const Ejercicio11(),
                   ),
                 );
               },
