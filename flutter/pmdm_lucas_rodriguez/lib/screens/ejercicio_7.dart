@@ -24,7 +24,6 @@ class Ejercicio7 extends StatelessWidget {
           'Ejercicio 7',
           style: TextStyle(fontWeight: FontWeight.bold),
         ),
-        backgroundColor: Colors.limeAccent,
       ),
       body: GridView.count(
         crossAxisCount: 3,

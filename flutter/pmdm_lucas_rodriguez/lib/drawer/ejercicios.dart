@@ -1,0 +1,13 @@
+export 'package:pmdm_lucas_rodriguez/screens/ejercicio_1.dart';
+export 'package:pmdm_lucas_rodriguez/screens/ejercicio_10.dart';
+export 'package:pmdm_lucas_rodriguez/screens/ejercicio_11.dart';
+export 'package:pmdm_lucas_rodriguez/screens/ejercicio_12.dart';
+export 'package:pmdm_lucas_rodriguez/screens/ejercicio_3.dart';
+export 'package:pmdm_lucas_rodriguez/screens/ejercicio_4.dart';
+export 'package:pmdm_lucas_rodriguez/screens/ejercicio_5.dart';
+export 'package:pmdm_lucas_rodriguez/screens/ejercicio_2.dart';
+export 'package:pmdm_lucas_rodriguez/screens/ejercicio_6.dart';
+export 'package:pmdm_lucas_rodriguez/screens/ejercicio_7.dart';
+export 'package:pmdm_lucas_rodriguez/screens/ejercicio_8.dart';
+export 'package:pmdm_lucas_rodriguez/screens/ejercicio_9.dart';
+export 'package:pmdm_lucas_rodriguez/screens/ejercicio_13.dart';

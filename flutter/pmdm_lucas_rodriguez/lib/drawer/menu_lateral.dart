@@ -1,16 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:pmdm_lucas_rodriguez/screens/ejercicio_1.dart';
-import 'package:pmdm_lucas_rodriguez/screens/ejercicio_10.dart';
-import 'package:pmdm_lucas_rodriguez/screens/ejercicio_11.dart';
-import 'package:pmdm_lucas_rodriguez/screens/ejercicio_3.dart';
-import 'package:pmdm_lucas_rodriguez/screens/ejercicio_4.dart';
-import 'package:pmdm_lucas_rodriguez/screens/ejercicio_5.dart';
-import 'package:pmdm_lucas_rodriguez/screens/ejercicio_2.dart';
-import 'package:pmdm_lucas_rodriguez/screens/ejercicio_6.dart';
-import 'package:pmdm_lucas_rodriguez/screens/ejercicio_7.dart';
-import 'package:pmdm_lucas_rodriguez/screens/ejercicio_8.dart';
-import 'package:pmdm_lucas_rodriguez/screens/ejercicio_9.dart';
+
+import 'ejercicios.dart';
 
 class MenuLateral extends StatelessWidget {
   const MenuLateral({super.key});
@@ -224,6 +215,40 @@ class MenuLateral extends StatelessWidget {
                 Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (BuildContext context) => const Ejercicio11(),
+                  ),
+                );
+              },
+            ),
+          ),
+          Ink(
+            color: const Color.fromARGB(126, 251, 250, 250),
+            child: ListTile(
+              title: Text(
+                "Ejercicio nº12",
+                style: GoogleFonts.alumniSans(fontSize: 25),
+              ),
+              onTap: () {
+                Navigator.of(context).pop();
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (BuildContext context) => const Ejercicio12(),
+                  ),
+                );
+              },
+            ),
+          ),
+          Ink(
+            color: const Color.fromARGB(126, 251, 250, 250),
+            child: ListTile(
+              title: Text(
+                "Ejercicio nº13",
+                style: GoogleFonts.alumniSans(fontSize: 25),
+              ),
+              onTap: () {
+                Navigator.of(context).pop();
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (BuildContext context) => const Ejercicio13(),
                   ),
                 );
               },

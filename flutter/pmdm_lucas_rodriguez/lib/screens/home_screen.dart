@@ -8,27 +8,31 @@ class MiAplicacion extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      title: 'Mi aplicación',
       debugShowCheckedModeBanner: false,
+      theme: ThemeData(
+        brightness: Brightness.light,
+        primaryColor: Colors.indigo,
+        scaffoldBackgroundColor: const Color.fromARGB(255, 253, 248, 230),
+        appBarTheme: const AppBarTheme(
+          backgroundColor: Colors.amber,
+          foregroundColor: Colors.black,
+          iconTheme: IconThemeData(color: Colors.black),
+        ),
+        textTheme: const TextTheme(
+          titleLarge: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
+          bodyMedium: TextStyle(fontSize: 18, color: Colors.black87),
+        ),
+      ),
       home: Scaffold(
-        backgroundColor: const Color.fromARGB(255, 253, 248, 230),
         appBar: AppBar(
           centerTitle: true,
           title: Text(
             "Flutter",
             style: GoogleFonts.acme(),
-            /*
-        // TextStyle(
-          color: const Color.fromARGB(255, 64, 255, 105),
-          fontSize: 80,
-          decoration: TextDecoration.lineThrough,
-          decorationColor: Colors.red,
-          fontFamily: 'Game',
-        ),
-        */
             textAlign: TextAlign.center,
             overflow: TextOverflow.fade,
           ),
-          backgroundColor: Colors.amber,
         ),
         drawer: MenuLateral(),
       ),

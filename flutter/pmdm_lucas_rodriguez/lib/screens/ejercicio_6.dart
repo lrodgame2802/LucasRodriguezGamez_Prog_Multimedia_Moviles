@@ -14,7 +14,6 @@ class Ejercicio6 extends StatelessWidget {
           'Ejercicio 6',
           style: TextStyle(fontWeight: FontWeight.bold),
         ),
-        backgroundColor: Colors.pinkAccent,
       ),
       body: Center(
         child: Column(

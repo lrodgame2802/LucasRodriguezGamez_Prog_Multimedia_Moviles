@@ -7,10 +7,8 @@ class Ejercicio3 extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-        backgroundColor: const Color.fromARGB(255, 255, 178, 173),
         appBar: AppBar(
           title: const Text('Ejercicio 3', style: TextStyle(fontWeight: FontWeight.bold),),
-          backgroundColor: Colors.redAccent,
         ),
         body: Center(
           child: Row(

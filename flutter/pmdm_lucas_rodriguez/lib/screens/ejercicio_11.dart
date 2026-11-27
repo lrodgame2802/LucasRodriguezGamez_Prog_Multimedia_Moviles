@@ -13,8 +13,8 @@ class Ejercicio11 extends StatelessWidget {
           'Ejercicio 11',
           style: TextStyle(fontWeight: FontWeight.bold),
         ),
-        backgroundColor: Colors.purpleAccent,
       ),
+      backgroundColor: Colors.white,
       body: Padding(
         padding: const EdgeInsets.only(top: 10),
         child: Column(

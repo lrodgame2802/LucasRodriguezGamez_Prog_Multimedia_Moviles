@@ -9,7 +9,6 @@ class Ejercicio4 extends StatelessWidget {
     return Scaffold(
         appBar: AppBar(
           title: const Text('Ejercicio 4', style: TextStyle(fontWeight: FontWeight.bold),),
-          backgroundColor: Colors.yellowAccent,
         ),
         body: Center(
           child: Column(

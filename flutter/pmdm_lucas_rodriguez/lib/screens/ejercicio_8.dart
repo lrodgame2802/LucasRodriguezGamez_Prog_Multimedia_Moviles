@@ -22,7 +22,6 @@ class Ejercicio8 extends StatelessWidget {
           'Ejercicio 8',
           style: TextStyle(fontWeight: FontWeight.bold),
         ),
-        backgroundColor: Colors.indigoAccent,
       ),
       body: Column(
         mainAxisAlignment: MainAxisAlignment.spaceEvenly,

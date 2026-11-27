@@ -37,7 +37,6 @@ class _Ejercicio10State extends State<Ejercicio10> {
           'Ejercicio 10',
           style: TextStyle(fontWeight: FontWeight.bold),
         ),
-        backgroundColor: Colors.indigoAccent,
       ),
       drawer: MenuLateral(),
       body: Center(
